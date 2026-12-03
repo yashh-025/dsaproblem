@@ -164,3 +164,7 @@ b.inorder(b.root)
 
 print("\n")
 b.average()
+
+
+
+#bst all
