@@ -1,4 +1,4 @@
-
+#imp code
 #1. Create a BST using product IDs.Insert the following product IDs:150, 100, 200, 75, 125, 175, 250, 60, 90, 110.
 
 
